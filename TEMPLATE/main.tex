@@ -1,0 +1,112 @@
+\documentclass{CLASS/NTU_PHD}
+
+% === Encoding and Language Settings ===
+\usepackage[utf8]{inputenc}        % Support for UTF-8 encoded characters
+\usepackage[english]{babel}        % Language support for English (e.g., hyphenation, headings)
+
+% === Mathematics Packages ===
+\usepackage{amsmath, amsfonts, amssymb, amsthm}  % Core math environments and symbols
+\usepackage{siunitx}              % For typesetting SI units (e.g., \SI{9.81}{\meter\per\second\squared})
+
+% === Graphics and Figures ===
+\usepackage{graphicx}             % Basic package to include images
+\usepackage{subcaption}          % Support for subfigures (e.g., subfigure (a), (b))
+\usepackage{stackengine}         % Allows overlapping content (e.g., stacked images)
+\usepackage{capt-of}             % For adding captions to non-floating content
+\usepackage{pdfpages}            % For including entire external PDF files (e.g., in appendix)
+
+% === Table Packages ===
+\usepackage{array}               % Extended options for array and tabular environments
+\usepackage{booktabs}            % High-quality table rules (e.g., \toprule, \midrule, \bottomrule)
+\usepackage{longtable}           % Tables that span multiple pages
+\usepackage{multirow}            % Allows cells to span multiple rows
+
+% === Bibliography and Hyperlinks ===
+\usepackage[authoryear, round]{natbib}  % Author-year citation style (e.g., (Smith, 2020))
+\usepackage{breakurl}                   % Allows line breaks in URLs (used with hyperref)
+\usepackage[pdfusetitle,hidelinks]{hyperref}     % Keeps links clickable but removes colored boxes
+
+% === Layout, Formatting, and Quotation ===
+\usepackage{setspace}           % Provides commands like \doublespacing or \onehalfspacing
+\usepackage{datetime}           % For customizing date format
+\usepackage{pdflscape}          % For landscape pages (e.g., wide tables)
+\usepackage{afterpage}          % Allows deferring page-dependent commands
+\usepackage{appendix}           % For customizable appendix formatting (e.g., in TOC and header)
+\usepackage{epigraph}           % For placing highlight quotes before chapters
+\usepackage{lipsum}             % For generating dummy text (useful for testing layout)
+
+% === Colored Block Quotes (Custom Box Style) ===
+\usepackage[most]{tcolorbox}    % For creating colored or styled text boxes
+\definecolor{block-gray}{gray}{0.85}  % Define custom gray color
+\newtcolorbox{blockquote}{      % Define blockquote environment for highlighted text
+    colback=block-gray,
+    grow to right by=-1mm,
+    grow to left by=-1mm,
+    boxrule=0pt,
+    boxsep=0pt,
+    breakable
+}
+
+% === Hyphenation and Justification Settings ===
+\tolerance=1
+\emergencystretch=\maxdimen
+\hyphenpenalty=10000
+\hbadness=10000
+
+% === Optional/Commented Out Packages ===
+% \usepackage{makeidx}            % For index generation (if needed)
+% \usepackage[none]{hyphenat}     % Disable hyphenation entirely (not recommended globally)
+% \usepackage{class/gantt}        % For Gantt chart support (needs separate style file)
+% \usepackage[hyphen]{url}        % Optional URL hyphenation fix
+% \def\UrlBreaks{\do\/\do-}       % Customize where to break URLs
+
+% === Document Metadata ===
+\title{THESIS TITLE}
+\subtitle{FIRST-NAME LAST-NAME}
+
+\affiliation{<Your School> \\
+<Your College>}
+\affilogo{CLASS/logos/logo_ntu.png}
+
+\TypeOfDocument{A thesis submitted to the Nanyang Technological University in partial fulfilment of the requirement for the degree of Doctor of Philosophy}
+
+\date{20XX}
+
+\begin{document}
+
+    % === Generate front matter: cover page, abstract, declaration, acknowledgements, etc. ===
+    \makefrontmatter
+
+    % === List of Figures and Tables ===
+    \listoffigures
+    \listoftables
+
+    % === Start Arabic page numbering from Chapter 1 onwards ===
+    \cleardoublepage
+    \pagenumbering{arabic}
+
+    % === Line spacing setting based on draft flag ===
+    \ifdefined\isdraft
+        \doublespacing           % Double spacing for draft
+    \else
+        \onehalfspacing          % 1.5 line spacing for final version
+    \fi
+
+    % === Main Content Chapters ===
+    \include{CHAPTERS/chapter1.tex}
+    \include{CHAPTERS/chapter2.tex}
+    \include{CHAPTERS/chapter3.tex}
+    \include{CHAPTERS/chapter4.tex}
+
+    % === Bibliography Section ===
+    \makebibliography{refs.bib}
+
+    % === Appendices Section (Optional) ===
+    \begin{appendices}
+
+        \include{APPENDICES/appendixA}
+        \include{APPENDICES/appendixB}
+
+    \end{appendices}
+
+\end{document}

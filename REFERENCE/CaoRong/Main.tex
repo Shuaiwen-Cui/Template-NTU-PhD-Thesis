@@ -1,0 +1,42 @@
+\documentclass[12pt,oneside]{book}
+\bibliographystyle{apacite}
+\usepackage{titlecaps}
+\usepackage{anyfontsize}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{amsfonts}
+\usepackage{fancyhdr}
+\usepackage{blindtext}
+\usepackage{type1cm}
+\usepackage{caption} 
+\captionsetup[table]{skip=10pt}
+\usepackage{fancybox}
+\usepackage{hyperref}
+\usepackage{apacite}
+\usepackage{titlesec}
+\renewcommand\thesection{\thechapter.\arabic{section}}
+\renewcommand\thesubsection{\thesection.\arabic{subsection}}
+\renewcommand\thesubsubsection{\thesubsection.\arabic{subsubsection}}
+\usepackage{geometry}
+\geometry{ a4paper, left=37mm,right=30mm,top=30mm,bottom=30mm, heightrounded}
+\pagestyle{headings}
+
+\begin{document}
+\input{Style/Title}
+\titleformat{\chapter}[display]
+{\normalfont\huge\bfseries\centering}{\chaptertitlename\ \thechapter}{18pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{1cm}
+\setlength{\parskip}{0.5cm}
+\begin{spacing}{1.5}
+
+
+  \chapter{Introduction}
+
+  \cite{zhang2026multi}
+
+
+\end{spacing}
+\backmatter
+\cleardoublepage
+\bibliography{bib_here}
+\end{document}

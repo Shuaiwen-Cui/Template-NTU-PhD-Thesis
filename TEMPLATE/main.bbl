@@ -1,0 +1,29 @@
+\begin{thebibliography}{4}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bonadonna and Costa(2013)]{bonadonna2013}
+Bonadonna, Costanza and Costa, Antonio.
+\newblock Modeling of tephra sedimentation from volcanic plumes.
+\newblock \emph{Modeling volcanic processes: The physics and mathematics of volcanism}, pages 173--202, 2013.
+
+\bibitem[Connor and Connor(2006)]{connor2006inversion}
+Connor, L.~J. and Connor, C.~B.
+\newblock {Inversion is the key to dispersion: understanding eruption dynamics by inverting tephra fallout}.
+\newblock In \emph{{Statistics in Volcanology}}. Geological Society of London, 01 2006.
+\newblock ISBN 9781862392083.
+
+\bibitem[Costa et~al.(2012)Costa, Folch, Macedonio, Giaccio, Isaia, and Smith]{costa2012}
+Costa, Antonio; Folch, A; Macedonio, G; Giaccio, B; Isaia, R, and Smith, VC.
+\newblock Quantifying volcanic ash dispersal and impact of the campanian ignimbrite super-eruption.
+\newblock \emph{Geophysical Research Letters}, 39\penalty0 (10), 2012.
+
+\bibitem[Volentik et~al.(2010)Volentik, Bonadonna, Connor, Connor, and Rosi]{volentik2010modeling}
+Volentik, Alain~CM; Bonadonna, Costanza; Connor, Charles~B; Connor, Laura~J, and Rosi, Mauro.
+\newblock {Modeling tephra dispersal in absence of wind: Insights from the climactic phase of the 2450 BP Plinian eruption of Pululagua volcano (Ecuador)}.
+\newblock \emph{Journal of Volcanology and Geothermal Research}, 193\penalty0 (1-2):\penalty0 117--136, 2010.
+
+\end{thebibliography}
